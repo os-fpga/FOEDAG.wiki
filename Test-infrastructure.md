@@ -1,36 +1,28 @@
+# Tests
 
+## GTest
+* Unittest
+* Integration tests
+* Using GTests for TCL interpreter classes
 
-|  **Tests**  |  |  | 
-|  --- |  --- |  --- | 
-| GTest | <ul><li>Unittest
+Notes:
+* Identify files that can be unit-tested.
+* How do we bootstrap the GUI?
 
-</li><li>Integration tests
+## TCL
+* Integration tests
 
-</li><li>Using GTests for TCL interpreter classes.
+Notes:
+* Missing test harnesses, TCL commands equivalent of GUI user actions.
 
-</li></ul> | <ul><li>Identify files that can be unit-tested.
+## TCL journal logs replay
 
-</li><li>How do we bootstrap the GUI ?
+Notes:
+* Missing TCL commands for user interactions with each GUI screen.
+* What we need to capture from GUI interactions?
+* Every GUI action needs to be piped into journal logs.
 
-<ul><li>To 
-
-</li></ul></li></ul> | 
-| TCL | <ul><li>Integration tests
-
-</li></ul> | <ul><li>Missing test harnesses,
-
-<ul><li>TCL commands equivalent of GUI user actions.
-
-</li></ul></li></ul> | 
-| TCL journal logs replay |  | <ul><li>Missing TCL commands for user interactions with each GUI screen.
-
-</li><li>What we need to capture from GUI interactions?
-
-</li><li>Every GUI action needs to be piped into journal logs.
-
-</li></ul> | 
-| User interaction testing (without the knowledge of code) |  |  | 
-|  |  |  | 
+## User interaction testing (without the knowledge of code)
 
 We can write tcl test just to target a sub-gui,
 
