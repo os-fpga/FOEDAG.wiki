@@ -46,12 +46,3 @@ Why this pattern?
 
 
 * C code to TCL code to C code?
-
-
-
-
-
-*****
-
-[[category.storage-team]] 
-[[category.confluence]] 
