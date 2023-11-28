@@ -268,17 +268,3 @@ What is currently provided is a basic prototype to get an idea for how this test
 
     * Gets complicated when multiple commits are being tested as you’ll need to figure out which commit caused the regression.
 
-
-
-    
-
-    
-
-
-
-
-
-*****
-
-[[category.storage-team]] 
-[[category.confluence]] 
