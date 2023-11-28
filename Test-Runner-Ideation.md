@@ -257,16 +257,3 @@ We currently run our tests from the [makefile](https://github.com/os-fpga/FOEDAG
 
 
     * Probably as simple as returning 0 or 1 in the makefile
-
-
-
-    
-
-
-
-
-
-*****
-
-[[category.storage-team]] 
-[[category.confluence]] 
